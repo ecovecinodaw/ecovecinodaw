@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Build output and test coverage
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# Angular and common monorepo tooling caches
+.angular/cache/
+.nx/
+.turbo/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+report.*.json
+*.pid
+*.seed
+*.tgz
+
+# Docker and local container data
+docker-data/
+docker-volumes/
+*.tar
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.iml
+*.sln.docstates
