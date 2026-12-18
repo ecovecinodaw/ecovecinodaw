@@ -1,0 +1,19 @@
+/* Estilos solo para las páginas de documentación: assets, wireframes y mockups */
+body { padding: 24px; }
+.muestra { display: inline-block; width: 140px; height: 80px; border-radius: 8px; color: #fff; padding: 8px; margin: 4px; font-size: 14px; vertical-align: top; }
+.logo-grande { display: inline-flex; align-items: center; gap: 12px; font-size: 32px; font-weight: 700; color: #1B5E20; }
+.logo-grande b { width: 56px; height: 56px; border-radius: 14px; background: #1B5E20; color: #fff; display: grid; place-items: center; }
+/* wireframes: cajas grises sin color, solo estructura */
+.wf { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 24px; }
+.pantalla { border: 2px solid #666; background: #fff; padding: 8px; min-height: 340px; display: flex; flex-direction: column; gap: 8px; font-size: 14px; }
+.pantalla h3 { margin: 0; font-size: 16px; background: #333; color: #fff; padding: 4px 8px; }
+.pantalla .barra { background: #bbb; padding: 6px; text-align: center; }
+.pantalla .bloque { background: #e4e4e4; border: 1px dashed #888; padding: 10px; }
+.pantalla .boton-wf { background: #888; color: #fff; padding: 8px; text-align: center; }
+.pantalla .fila { display: flex; gap: 8px; } .pantalla .fila > * { flex: 1; }
+/* mockups: marcos de dispositivo con la página real dentro */
+.dispositivos { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start; }
+.movil, .escritorio { border: 12px solid #222; background: #222; }
+.movil { width: 390px; border-radius: 36px; } .movil iframe { width: 100%; height: 720px; }
+.escritorio { width: 1000px; border-radius: 12px; } .escritorio iframe { width: 100%; height: 620px; }
+iframe { border: 0; background: #fff; display: block; }

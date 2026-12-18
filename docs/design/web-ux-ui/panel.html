@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- necesario para el diseño móvil -->
+  <title>Panel · EcoVecinos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Material+Symbols+Outlined&display=swap"> <!-- fuente e iconos -->
+  <link rel="stylesheet" href="estilos.css"> <!-- estilos de toda la web -->
+</head>
+<body>
+  <!-- Menú lateral (escritorio) -->
+  <nav class="menu">
+    <div class="logo"><span class="icono">apartment</span> EcoVecinos</div>
+    <a href="tablon.html"><span class="icono">campaign</span> Tablón de anuncios</a>
+    <a href="incidencias.html"><span class="icono">build</span> Incidencias</a>
+    <a href="juntas.html"><span class="icono">event_available</span> Juntas</a>
+    <a href="agenda.html"><span class="icono">contact_phone</span> Agenda</a>
+    <a href="panel.html" class='activo'><span class="icono">admin_panel_settings</span> Panel de comunidad</a>
+    <a class="salir" href="index.html"><span class="icono">logout</span> Cerrar sesión</a>
+  </nav>
+
+  <!-- Cabecera: comunidad seleccionada y usuario -->
+  <header class="cabecera">
+    <span><span class="icono">location_city</span> <b>C/ Gran Vía 42, Bloque B</b></span>
+    <span><span class="icono">contrast</span> Accesibilidad</span>
+    <span><span class="icono">person</span> <b>Carlos Mendoza</b> · Presidente</span>
+  </header>
+
+  <!-- Contenido de la página -->
+  <main class="contenido">
+  <h1>Panel de la comunidad</h1>
+  <p>C/ Gran Vía 42 · NIF H-28491029</p>
+  <!-- Datos generales -->
+  <div class="rejilla cuatro">
+    <div class="tarjeta "><small>Viviendas</small><div class="dato">32</div>residenciales</div>
+    <div class="tarjeta "><small>Locales</small><div class="dato">8</div>comerciales</div>
+    <div class="tarjeta "><small>Garajes</small><div class="dato">40</div>plazas</div>
+    <div class="tarjeta "><small>Coeficientes</small><div class="dato">100%</div>suma LPH</div>
+  </div>
+
+  <h2>Censo de vecinos y viviendas</h2>
+  <div class="tabla-scroll"> <!-- permite deslizar la tabla en móvil -->
+    <table class="tabla">
+      <tr><th>Vivienda</th><th>Titular</th><th>Teléfono</th><th>Coef.</th><th>Estado en la app</th></tr>
+      <tr><td>1º A</td><td>Carlos Mendoza (Presidente)</td><td>600 12 34 56</td><td>3.150 %</td><td></td></tr>
+      <tr><td>1º B</td><td>Elena Garrido</td><td>611 98 76 54</td><td>3.150 %</td><td><span class="etiqueta verde">Registrado</span></td></tr>
+      <tr><td>2º A</td><td>Dolores Santos</td><td>622 33 44 55</td><td>3.150 %</td><td><span class="etiqueta amarillo">Acceso delegado</span></td></tr>
+      <tr><td>2º B</td><td>Pendiente de registro</td><td>—</td><td>3.150 %</td><td><span class="etiqueta rojo">Invitación enviada</span></td></tr>
+    </table>
+  </div>
+  <p><small>Mostrando 4 de 40 entidades inscritas</small></p>
+  </main>
+
+  <!-- Menú inferior (móvil y tablet) -->
+  <nav class="menu-movil">
+    <a href="tablon.html"><span class="icono">campaign</span>Anuncios</a>
+    <a href="incidencias.html"><span class="icono">build</span>Incidencias</a>
+    <a href="juntas.html"><span class="icono">event_available</span>Juntas</a>
+    <a href="agenda.html"><span class="icono">contact_phone</span>Agenda</a>
+  </nav>
+</body>
+</html>

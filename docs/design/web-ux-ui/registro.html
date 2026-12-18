@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- necesario para el diseño móvil -->
+  <title>Registro · EcoVecinos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Material+Symbols+Outlined&display=swap"> <!-- fuente e iconos -->
+  <link rel="stylesheet" href="estilos.css"> <!-- estilos de toda la web -->
+</head>
+<body>
+  <main style="max-width:640px;margin:0 auto">
+  <h1>Crear cuenta</h1>
+  <p>Datos del vecino y de la vivienda</p>
+  <form class="tarjeta" action="index.html"> <!-- formulario con validación del navegador -->
+    <label>Nombre y apellidos <input type="text" placeholder=" " required></label>
+    <label>Correo electrónico <input type="email" placeholder=" " required></label>
+    <label>Contraseña (mínimo 8 caracteres) <input type="password" placeholder=" " required minlength="8"></label>
+    <label>Código de comunidad <input type="text" placeholder=" " required></label>
+    <label>Vivienda (piso y puerta) <input type="text" placeholder=" " required></label>
+    <label><span><input type="checkbox" required> Acepto la <a class="enlace" href="privacidad.html">política de privacidad</a></span></label>
+    <button class="boton">Registrarme</button>
+  </form>
+  </main>
+</body>
+</html>

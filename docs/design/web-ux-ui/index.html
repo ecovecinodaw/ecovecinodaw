@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- necesario para el diseño móvil -->
+  <title>Acceso · EcoVecinos</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Material+Symbols+Outlined&display=swap"> <!-- fuente e iconos -->
+  <link rel="stylesheet" href="estilos.css"> <!-- estilos de toda la web -->
+</head>
+<body>
+  <main style="max-width:640px;margin:0 auto">
+  <h1><span class="icono">apartment</span> EcoVecinos</h1>
+  <p>Accede a tu comunidad</p>
+  <form class="tarjeta" action="tablon.html"> <!-- formulario con validación del navegador -->
+    <label>Correo electrónico <input type="email" placeholder=" " required></label>
+    <label>Contraseña <input type="password" placeholder=" " required minlength="8"></label>
+    <button class="boton">Entrar</button>
+  </form>
+  <p>¿No tienes cuenta? <a class="enlace" href="registro.html">Regístrate</a> · <a class="enlace" href="privacidad.html">Privacidad</a></p>
+
+  <!-- Aviso de cookies: se cierra con la casilla, sin JavaScript -->
+  <input type="checkbox" id="cookies">
+  <div class="cookies">Usamos solo las cookies necesarias para tu sesión. <label for="cookies">Entendido</label></div>
+  </main>
+</body>
+</html>
